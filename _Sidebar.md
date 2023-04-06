@@ -1,5 +1,5 @@
 ### Home
-* [home](https://github.com/yongfire38/egovframe-template-simple-backendv/wiki)
+* [home](https://github.com/eGovFramework/egovframe-template-simple-backend/wiki)
 
 ### 기술 문서
 * [@Controller와 @RestController](https://github.com/eGovFramework/egovframe-template-simple-backend/wiki/@Controller%EC%99%80-@RestController)
