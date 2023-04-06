@@ -105,6 +105,6 @@ Pull request 요청 내용을 작성 후 __[Create pull request]__ 버튼을 클
   내 로컬 저장소는 표준프레임워크 원격 저장소와 동기화 되었지만, 내 원격 저장소는 아직 반영이 되지 않은 상태이기 때문에 Push 하게 되면
 원본 원격 저장소와 Forked 된 내 원격 저장소와 일치 된다.
 
-  이후 개발 작업도 제 [3절](https://github.com/eGovFramework/egovframe-template-simple-react/wiki/%EA%B0%9C%EB%B0%9C-%EC%9E%91%EC%97%85-%ED%9B%84-Push,-Pull-Request,-%EB%8F%99%EA%B8%B0%ED%99%94#3-%EC%9B%90%EB%B3%B8-%EC%9B%90%EA%B2%A9-%EC%A0%80%EC%9E%A5%EC%86%8C%EC%97%90-%EB%B0%98%EC%98%81-%EC%9A%94%EC%B2%AD-pull-request), [4절](https://github.com/eGovFramework/egovframe-template-simple-react/wiki/%EA%B0%9C%EB%B0%9C-%EC%9E%91%EC%97%85-%ED%9B%84-Push,-Pull-Request,-%EB%8F%99%EA%B8%B0%ED%99%94#4-pull-request-%EC%9D%B4%ED%9B%84-%EA%B2%80%ED%86%A0-%EB%82%B4%EC%9A%A9-%ED%99%95%EC%9D%B8)을 반복하면 된다.
+  이후 개발 작업도 제 [3절](https://github.com/eGovFramework/egovframe-template-simple-backend/wiki/%EA%B0%9C%EB%B0%9C-%EC%9E%91%EC%97%85-%ED%9B%84-Push,-Pull-Request,-%EB%8F%99%EA%B8%B0%ED%99%94#3-%EC%9B%90%EB%B3%B8-%EC%9B%90%EA%B2%A9-%EC%A0%80%EC%9E%A5%EC%86%8C%EC%97%90-%EB%B0%98%EC%98%81-%EC%9A%94%EC%B2%AD-pull-request), [4절](https://github.com/eGovFramework/egovframe-template-simple-backend/wiki/%EA%B0%9C%EB%B0%9C-%EC%9E%91%EC%97%85-%ED%9B%84-Push,-Pull-Request,-%EB%8F%99%EA%B8%B0%ED%99%94#4-pull-request-%EC%9D%B4%ED%9B%84-%EA%B2%80%ED%86%A0-%EB%82%B4%EC%9A%A9-%ED%99%95%EC%9D%B8)을 반복하면 된다.
 
   
