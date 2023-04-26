@@ -3,6 +3,7 @@
 
 ### 기술 문서
 * [@Controller와 @RestController](https://github.com/eGovFramework/egovframe-template-simple-backend/wiki/@Controller%EC%99%80-@RestController)
+* [Lombok 설명 및 활용](https://github.com/eGovFramework/egovframe-template-simple-backend/wiki/Lombok-%EC%84%A4%EB%AA%85-%EB%B0%8F-%ED%99%9C%EC%9A%A9)
 
 ### wiki 페이지 편집 가이드
 * [wiki 페이지 관리](https://github.com/eGovFramework/egovframe-template-simple-backend/wiki/wiki-%ED%8E%98%EC%9D%B4%EC%A7%80-%EA%B4%80%EB%A6%AC)
